@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/drone-full.jpg" alt="ESP32 LoRa Quadcopter - Full Implementation" width="92%"/>
+<img src="assets/drone-full.jpeg" alt="ESP32 LoRa Quadcopter - Full Implementation" width="92%"/>
 
 # 🚁 ESP32 LoRa Quadcopter
 
