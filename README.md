@@ -58,18 +58,18 @@ This project is a **complete DIY quadcopter ecosystem** built from scratch on lo
 <div align="center">
 
 ### Full implementation (airborne-ready build)
-<img src="assets/drone-full.jpg" alt="Full drone build" width="88%"/>
+<img src="assets/drone-full.jpeg" alt="Full drone build" width="88%"/>
 
 <br/><br/>
 
 | 🎮 Custom Transmitter | 🧠 Flight Controller & Receiver stack |
 |:---:|:---:|
-| <img src="assets/transmitter.jpg" alt="Transmitter" width="100%"/> | <img src="assets/flight-controller-closeup.jpg" alt="Flight controller close-up" width="100%"/> |
+| <img src="assets/transmitter.jpeg" alt="Transmitter" width="100%"/> | <img src="assets/flight-controller-closeup.jpeg" alt="Flight controller close-up" width="100%"/> |
 | Dual joysticks, LoRa module, ST7735 TFT, Li-ion + boost power board | Flight-controller ESP32 (left) and LoRa receiver ESP32 (right) with OLEDs, MPU6050, GPS |
 
 | 📐 Angle view with ground station | 🔝 Top view during bench test |
 |:---:|:---:|
-| <img src="assets/drone-angle-view.jpg" alt="Angle view" width="100%"/> | <img src="assets/drone-top-view.jpg" alt="Top view" width="100%"/> |
+| <img src="assets/drone-angle-view.jpeg" alt="Angle view" width="100%"/> | <img src="assets/drone-top-view.jpeg" alt="Top view" width="100%"/> |
 
 </div>
 
