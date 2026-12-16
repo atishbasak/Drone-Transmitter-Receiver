@@ -469,7 +469,7 @@ Distributed under the **MIT License**. See `LICENSE` for details.
 
 *If this project helped you, please ⭐ the repo!*
 
-<img src="assets/drone-top-view.jpg" alt="Drone top view" width="70%"/>
+<img src="assets/drone-top-view.jpeg" alt="Drone top view" width="70%"/>
 
 
 </div>
